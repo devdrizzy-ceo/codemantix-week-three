@@ -1,0 +1,351 @@
+ 
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+   
+h1, h2, h3, h4, h5, h6{
+    font-family: Georgia, 'Times New Roman', serif;
+}
+p{
+    color: #374151;
+}
+span, p, button{
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+
+header{
+    display: flex;
+    position: sticky;
+    top: 0;
+    column-gap: 50px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(20, 9, 43);
+    color: #fff;
+    padding: 20px 90px;
+    box-shadow: 0 2px 4px rgba(13, 11, 11, 0.687);
+    z-index: 1000;
+}
+
+nav{
+display: flex;
+flex-direction: row;
+gap: 30px;
+color: rgba(249, 248, 248, 0.658);
+}
+
+.navlink{
+    text-decoration: none;
+    color: rgba(249, 248, 248, 0.658);
+    font-size: 17px;
+    font-family: "Georgia", serif;
+}
+
+.navlink:hover{
+    color: #15803d;
+}
+
+#hero {
+    background:linear-gradient(135deg, rgb(20, 9, 43), rgb(3, 29, 3)        );
+    color:#fff;
+    display: flex;
+    
+    padding: 150px 100px;
+    }
+#hero span{
+    color:#15803d; 
+}
+
+.first-image,.second-container {
+    border-radius:20px;
+    box-shadow: 0px 2px 4px rgba(9, 2, 26, 0.879);
+}
+
+#hero > .hero-section > h2 {
+    font-size: 4em;
+    
+}
+
+#first-paragraph{
+    letter-spacing: 1px;
+    line-height: 1.5;
+    font-weight: 1000px;
+    font-size: 25px;
+}
+
+.my-buttons{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.explore, .get-in-touch,button {
+    padding: 10px 20px;
+    background-color: #16a34a;
+    color: #f0f8ff;
+    border-radius: 100px ;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+}
+
+.get-in-touch {
+      color: #fff;
+      background-color: rgb(20, 9, 43);
+      opacity: 2;
+      border: 2px solid white;
+      transition: transform 0.2s ease;
+}
+.get-in-touch:hover{
+    color: #15803d;
+    background-color: #fff;
+    transform: translateY(-3px)
+}
+ button:hover, .explore:hover{
+ transform: translateY(-3px);
+ background-color: #15803d;
+}
+#about{
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;  
+    padding: 150px 100px;
+    gap: 150px;
+}
+
+.about-left, .about-right {
+    width: 50%;
+    margin: 0px auto;
+}
+
+
+.about-left .who{
+    border-radius: 999px;
+    background-color: #eef8ef;
+    font-size: 25px;
+    color: #16a34a;
+    padding: 10px 18px;
+    font-weight: 700;
+}
+
+ .about-heading{
+    margin-top: 20px;
+    font-size: 60px;
+}
+
+.learnmorebutton{
+    background-color:#16a34a ;
+    color: #fff;
+    margin-top: 50px;
+    font-weight: 500;
+    border-radius: 999px;
+    padding: 10px 50px;
+    font-size: 30px;
+    border: none;
+}
+.learnmorebutton:hover{
+transform: translateY(-3px);
+background-color:#15803d ;
+cursor: pointer;
+}
+ .about-left p{
+    font-size: 30px;
+    margin-top: 20px;
+    font-weight: 400;
+ }
+
+  .about-right{
+     height: 480px;
+     overflow: hidden;
+
+  }
+.about-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        
+    border-radius: 20px;
+}
+
+/* this is the services section */
+
+#Services{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+}
+
+
+.what, .promise, .reach {
+     border-radius: 999px;
+    background-color: #eef8ef;
+    font-size: 20px;
+    color: #16a34a;
+    padding: 10px 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+#Services h2,.reasons , h5 {
+    font-size: 40px;
+}
+
+#Services p{
+    font-size: 20px;
+    line-height: 50px;
+}
+
+.unordered-list{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    list-style: none;
+    gap: 30px;
+    width: 85%;
+    margin: 0 auto;
+
+}
+.list{
+    padding: 30px;
+    background-color:#f9fafb ;
+    border: 1px solid #e5e7eb;
+    border-radius:16px;  
+    text-align: left;
+    transition: all 0.3s ease;
+    }
+.list:hover{
+   transform: translateY(-6px);
+   box-shadow: 0px 0px 20px rgb(234, 224, 224);
+   color: #cec7c7;
+}
+.emoji{
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#Services .list p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 350;
+   
+}
+
+h3 {
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #000;
+    font-weight: 550;
+    margin-top: 25px;
+    display: block;
+    margin-bottom: 25px ;
+}
+
+/* This is why you should choose us */
+
+ #Whyus{
+    background-color:#f9fafb ;
+    text-align: center;
+    padding: 40px;
+    width: 90%;
+    margin: 90px auto;
+    border-radius: 30px;
+    display: flex;
+    }
+.whyus-right{
+    width: 50%;
+    display: block;
+    text-align: left;
+    margin-top: 50px;
+}
+.ordered-list{
+   list-style: none;
+   
+}
+
+.second-list{
+    margin-bottom: 30px;
+    display: flex;
+    gap: 15px;
+}
+.list-text{
+    margin-top: 15px;
+}
+
+.whyus-left{
+    width: 55%;
+    margin: 90px 0px;
+}
+.whyus-image{
+    height: 98%;
+    width: 85%;        
+    border-radius: 20px;
+}   
+/* this is the contact us section */
+
+.contact-us{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+    width: 60%;
+    margin: 60px auto;
+}
+.messagebox {
+  grid-column: span 2;
+  margin-bottom: 20px;
+}
+form div {
+    display: flex;
+    flex-direction: column;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+input, textarea{
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #c6caca;
+    margin: 15px 0px;
+   
+}
+
+input:focus, textarea:focus {
+    border: 2px solid rgb(67, 193, 67);
+    
+}
+
+textarea{
+    min-height: 150px;
+    resize: vertical;
+}
+
+footer{
+    background-color: rgb(20, 9, 43);
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+footer h6{
+    color: #eef8ef;
+    margin-bottom: 40px;
+    font-size: 50px;
+}
